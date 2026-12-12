@@ -4,7 +4,17 @@
   <id>https://status.jinc.io/</id>
   <link href="https://status.jinc.io/"/>
   <link rel="self" href="https://status.jinc.io/feed.xml"/>
-  <updated>2026-12-07T17:41:43Z</updated>
+  <updated>2026-12-12T13:26:08Z</updated>
+  <entry>
+    <id>https://github.com/jnnkls/jinc-upptime/issues/14</id>
+    <title>homepage is down</title>
+    <link href="https://status.jinc.io/incidents/#14"/>
+    <published>2026-12-12T13:26:08Z</published>
+    <updated>2026-12-12T13:26:08Z</updated>
+    <content type="text">INVESTIGATING (2026-12-12T13:26:08Z): homepage (https://jnnkls.dev) was down:
+- HTTP code: 429
+- Response time: 178 ms</content>
+  </entry>
   <entry>
     <id>https://github.com/jnnkls/jinc-upptime/issues/13</id>
     <title>Immich is down</title>
