@@ -4,7 +4,7 @@
   <id>https://status.jinc.io/</id>
   <link href="https://status.jinc.io/"/>
   <link rel="self" href="https://status.jinc.io/feed.xml"/>
-  <updated>2026-12-17T04:35:59Z</updated>
+  <updated>2026-12-25T22:01:10Z</updated>
   <entry>
     <id>https://github.com/jnnkls/jinc-upptime/issues/14</id>
     <title>[Resolved] homepage is down</title>
@@ -19,11 +19,13 @@ INVESTIGATING (2026-12-12T13:26:08Z): homepage (https://jnnkls.dev) was down:
   </entry>
   <entry>
     <id>https://github.com/jnnkls/jinc-upptime/issues/13</id>
-    <title>Immich is down</title>
+    <title>[Resolved] Immich is down</title>
     <link href="https://status.jinc.io/incidents/#13"/>
     <published>2026-12-07T17:41:43Z</published>
-    <updated>2026-12-07T17:41:43Z</updated>
-    <content type="text">INVESTIGATING (2026-12-07T17:41:43Z): Immich (https://immich.jinc.io/api/server/ping) was down:
+    <updated>2026-12-25T22:01:10Z</updated>
+    <content type="text">RESOLVED (2026-12-25T22:01:10Z): Immich is back up in b64b5da after 18 days, 4 hours, 19 minutes.
+
+INVESTIGATING (2026-12-07T17:41:43Z): Immich (https://immich.jinc.io/api/server/ping) was down:
 - HTTP code: 0
 - Response time: 0 ms</content>
   </entry>
