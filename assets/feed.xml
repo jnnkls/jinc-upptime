@@ -4,14 +4,16 @@
   <id>https://status.jinc.io/</id>
   <link href="https://status.jinc.io/"/>
   <link rel="self" href="https://status.jinc.io/feed.xml"/>
-  <updated>2026-12-25T22:12:12Z</updated>
+  <updated>2026-12-25T23:21:17Z</updated>
   <entry>
     <id>https://github.com/jnnkls/jinc-upptime/issues/15</id>
-    <title>Immich is down</title>
+    <title>[Resolved] Immich is down</title>
     <link href="https://status.jinc.io/incidents/#15"/>
     <published>2026-12-25T22:12:12Z</published>
-    <updated>2026-12-25T22:12:12Z</updated>
-    <content type="text">INVESTIGATING (2026-12-25T22:12:12Z): Immich (https://immich.jinc.io/api/server/ping) was down:
+    <updated>2026-12-25T23:21:17Z</updated>
+    <content type="text">RESOLVED (2026-12-25T23:21:17Z): Immich is back up in 9e54344 after 1 hour, 9 minutes.
+
+INVESTIGATING (2026-12-25T22:12:12Z): Immich (https://immich.jinc.io/api/server/ping) was down:
 - HTTP code: 0
 - Response time: 0 ms</content>
   </entry>
